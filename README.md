@@ -1,0 +1,1 @@
+# Jogo-Educacional---tabela-periodica-A-com-corre-o-
